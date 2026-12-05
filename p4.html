@@ -11,36 +11,15 @@
       <!-- home page -->
       <section class="page" id="home">
         <nav aria-label="Main navigation">
-          <svg
-            class="search-icon"
-            aria-hidden="true"
-            viewBox="0 0 24 24"
-            width="24"
-            height="24"
-          >
-            <circle
-              cx="10"
-              cy="10"
-              r="7"
-              fill="none"
-              stroke="#000000"
-              stroke-width="2"
-            />
-            <line
-              x1="15.5"
-              y1="15.5"
-              x2="22"
-              y2="22"
-              stroke="#000000"
-              stroke-width="2"
-              stroke-linecap="round"
-            />
-          </svg>
-
           <ul class="links">
+            <li class="home-next">
+              <a class="arrow" href="#phone-stand" aria-label="Next page"
+                >&gt;</a
+              >
+            </li>
             <li>
-              <details class="dropdown">
-                <summary>Disability Type</summary>
+              <div class="dropdown">
+                <button type="button" class="dropbtn">Disability Type</button>
                 <ul class="menu">
                   <li><a href="#phone-stand">Visual Support for Reading</a></li>
                   <li><a href="#utensils">Motor Support for Grip</a></li>
@@ -48,11 +27,11 @@
                     <a href="#knife-guide">Motor Support for Arthritis</a>
                   </li>
                 </ul>
-              </details>
+              </div>
             </li>
             <li>
-              <details class="dropdown">
-                <summary>Build Guides</summary>
+              <div class="dropdown">
+                <button type="button" class="dropbtn">Build Guides</button>
                 <ul class="menu">
                   <li>
                     <a href="#phone-stand-makers"
@@ -66,7 +45,7 @@
                   </li>
                   <li><a href="#knife-makers">Knife Guide Arthritis Aid</a></li>
                 </ul>
-              </details>
+              </div>
             </li>
             <li class="right-start"><a href="#contact">Contact Us</a></li>
             <li><a href="#home">Home Page</a></li>
@@ -480,7 +459,7 @@
         </div>
       </section>
 
-      <!-- contact page -->
+      <!-- contact -->
       <footer id="contact">
         <h2>Assistive <br class="mobile-break" />Technology Device</h2>
         <p class="tagline">
@@ -494,22 +473,12 @@
         </p>
         <p class="contact-label">Return to Homepage:</p>
         <a class="home-button" href="#home" aria-label="Return to homepage">
-          <svg aria-hidden="true" viewBox="0 0 24 24" width="60%" height="60%">
-            <path
-              d="M3 11.5 12 3.5l9 8V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"
-              fill="none"
-              stroke="#ffffff"
-              stroke-width="2"
-              stroke-linejoin="round"
-            />
-            <path
-              d="M9.5 21v-6.5h5V21"
-              fill="none"
-              stroke="#ffffff"
-              stroke-width="2"
-              stroke-linejoin="round"
-            />
-          </svg>
+          <img
+            class="home-icon"
+            src="home-icon.svg"
+            alt=""
+            aria-hidden="true"
+          />
         </a>
       </footer>
     </main>
